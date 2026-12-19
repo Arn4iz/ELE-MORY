@@ -1,0 +1,2 @@
+Session 4 assets cropped from the generated dashboard. Rounded masks remove the outside corners; internal panel backgrounds are retained. Some rectangular illustrations retain their original background. The logo has its original transparency.
+Educational corrections before implementation: hydrogen belongs to Group 1 but is not an alkali metal; use a verified periodic table rather than the decorative generated table (its labels and cells contain errors). The highlighted answer is a feedback-state asset, not a default answer.
